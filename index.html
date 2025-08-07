@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Railway Route Optimizer</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    
+    <div class="container">
+        <h1>Railway Route Optimizer</h1>
+        <label for="source">Select Source Station:</label>
+        <select id="source" onchange="displayWeather()"></select>
+
+        <label for="destination">Select Destination Station:</label>
+        <select id="destination" onchange="displayWeather()"></select>
+
+        <br>
+
+        <input type="checkbox" id="delaytoggle" checked />
+        <label for="delaytoggle">Include Real-Time Delay</label>
+   
+        <br>
+
+        <div id="weather"></div>
+        <button onclick="findRoute()">Find Shortest Route</button>
+
+        <div class="result">
+            <h2>Optimized Route:</h2>
+            <p id="output"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    </body>
+</html>
